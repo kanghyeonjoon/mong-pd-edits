@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "snapshot_hash": "b0c4ccb16110fb1c42cc6ae59be6b51b738d9a86f67f2c49aac08ac724835c7d",
+  "protected": [],
+  "question_groups": [
+    {
+      "id": "question-1",
+      "anchors": [
+        "video:wide"
+      ],
+      "members": [
+        "video:bar",
+        "video:q",
+        "video:text"
+      ]
+    }
+  ],
+  "speech_groups": [],
+  "captions": [
+    {
+      "clip": "video:text",
+      "text": "붓기가 있다고 해서\n다 안 하는 건 아닙니다"
+    }
+  ]
+}

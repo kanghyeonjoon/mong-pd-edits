@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "name": "클라이언트 병원 — 기획안9에서 확립한 규칙",
+  "normalize_mgt_span": true,
+  "include_disabled_mgt": true,
+  "continuity_tracks": [],
+  "master_audio": null
+}

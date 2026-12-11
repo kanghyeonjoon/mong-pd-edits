@@ -1,0 +1,163 @@
+{
+  "sequence": "demo-sequence",
+  "name": "클라이언트 규칙 데모",
+  "end": "2540160000000",
+  "clips": [
+    {
+      "type": "video",
+      "track": 0,
+      "index": 0,
+      "node": "wide",
+      "name": "wide",
+      "start": "0",
+      "end": "1270080000000",
+      "inPoint": "0",
+      "outPoint": "1270080000000",
+      "speed": 1,
+      "disabled": false,
+      "mgt": false,
+      "media": "camera.mp4",
+      "components": [
+        {
+          "name": "ADBE Test",
+          "properties": [
+            {
+              "name": "Value",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "track": 0,
+      "index": 0,
+      "node": "single",
+      "name": "single",
+      "start": "1270080000000",
+      "end": "2540160000000",
+      "inPoint": "0",
+      "outPoint": "1270080000000",
+      "speed": 1,
+      "disabled": false,
+      "mgt": false,
+      "media": "camera.mp4",
+      "components": [
+        {
+          "name": "ADBE Test",
+          "properties": [
+            {
+              "name": "Value",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "track": 1,
+      "index": 0,
+      "node": "bar",
+      "name": "bar",
+      "start": "254016000000",
+      "end": "762048000000",
+      "inPoint": "0",
+      "outPoint": "508032000000",
+      "speed": 1,
+      "disabled": false,
+      "mgt": false,
+      "media": "bar.png",
+      "components": [
+        {
+          "name": "ADBE Test",
+          "properties": [
+            {
+              "name": "Value",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "track": 2,
+      "index": 0,
+      "node": "q",
+      "name": "q",
+      "start": "254016000000",
+      "end": "762048000000",
+      "inPoint": "0",
+      "outPoint": "30481920000000",
+      "speed": 1,
+      "disabled": false,
+      "mgt": true,
+      "media": "text.aegraphic",
+      "components": [
+        {
+          "name": "ADBE Test",
+          "properties": [
+            {
+              "name": "Value",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "track": 3,
+      "index": 0,
+      "node": "text",
+      "name": "text",
+      "start": "254016000000",
+      "end": "762048000000",
+      "inPoint": "0",
+      "outPoint": "30481920000000",
+      "speed": 1,
+      "disabled": false,
+      "mgt": true,
+      "media": "text.aegraphic",
+      "components": [
+        {
+          "name": "ADBE Test",
+          "properties": [
+            {
+              "name": "Value",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "audio",
+      "track": 0,
+      "index": 0,
+      "node": "voice",
+      "name": "voice",
+      "start": "0",
+      "end": "2540160000000",
+      "inPoint": "0",
+      "outPoint": "2540160000000",
+      "speed": 1,
+      "disabled": false,
+      "mgt": false,
+      "media": "kim-microphone.wav",
+      "components": [
+        {
+          "name": "ADBE Test",
+          "properties": [
+            {
+              "name": "Value",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
